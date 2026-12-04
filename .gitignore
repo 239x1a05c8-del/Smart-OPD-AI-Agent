@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+venv/
+.venv/
+*.pyc
+data/smart_opd.db
+data/guided_demo/
+assets/generated/*.pdf
